@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
-import profilePic from '../assets/images/f14c3519-0115-4a24-ac52-c77a294a20b3.jpg';
+
+const profilePic = 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80';
 
 export default function Hero() {
   return (
