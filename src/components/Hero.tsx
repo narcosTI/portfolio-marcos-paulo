@@ -20,7 +20,7 @@ export default function Hero() {
           </div>
           
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold font-display leading-tight text-white">
-            Olá, eu sou <span className="bg-gradient-to-r from-[#f7971e] to-[#ffd200] bg-clip-text text-transparent">Marcos Paulo</span>
+            <span className="bg-gradient-to-r from-[#f7971e] to-[#ffd200] bg-clip-text text-transparent">Marcos Paulo</span>
           </h1>
 
           <p className="text-xl sm:text-2xl font-medium text-[#ffd200]">
