@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio Marcos Paulo",
+  "description": "Portfolio de Marcos Paulo de Souza Rocha com previsao do tempo Clima Agora, EcoStore e projetos.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
